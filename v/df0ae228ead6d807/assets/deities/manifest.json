@@ -1,0 +1,557 @@
+{
+  "dimensions": [
+    1120,
+    1400
+  ],
+  "states": {
+    "allow": "允准",
+    "uncertain": "未明",
+    "deny": "未允"
+  },
+  "deities": {
+    "baosheng": {
+      "allow": {
+        "path": "deities/baosheng/allow.webp",
+        "sha256": "40d06602727ff8b980b74c5e438071aba80278c64bb2636a1c00a740a3c5a585",
+        "sourcePngSha256": "3a39863f05d39cc250fde06b10cffaf264548c73a840a8e9f1cb5d12bea688cb",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/baosheng/uncertain.webp",
+        "sha256": "22a4033e635049731f4eca7008854a3edbf08b2189acde419583942bc7f39b0e",
+        "sourcePngSha256": "453506bdec2a2bcedcbafe5d881ee6d4de5d63befc233d26f1070d9eec0f0f77",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/baosheng/deny.webp",
+        "sha256": "987002a305216f5d7cc0bee6aabb2f372e5480bfb626eceaf1a611eaa7bbc29a",
+        "sourcePngSha256": "8ad880482536ea895321a6278ef2bb1d740fd3fff178f8e3bbdcbd1e8627ba87",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "caishen": {
+      "allow": {
+        "path": "deities/caishen/allow.webp",
+        "sha256": "96e8ea36be607a7c750ab04e6e930ec1516764204985ed7ab98ccc76b222b1cb",
+        "sourcePngSha256": "c4b74400afb0a728c4bb8011d3359dec0cd054b34b9e5c888f6ae53d499237ca",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/caishen/uncertain.webp",
+        "sha256": "6ac24ab38d5bf7e7dc5af2014b690ca65088ded2b02114c7f59047ebc2e714c5",
+        "sourcePngSha256": "6cceafac7e97576496468c15c56af1415e48dadaff0ec4dd5ef6991895ada578",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/caishen/deny.webp",
+        "sha256": "abcea0d43adc6a594f47dd0e6feba4b85631fd35cf037fb728a970874cc18551",
+        "sourcePngSha256": "7f8ab762c92832c088bbed1bc5433c6429327647703b24870904f0a56000e09f",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "chegong": {
+      "allow": {
+        "path": "deities/chegong/allow.webp",
+        "sha256": "9c0832ba46e4ae287455b91e713f3a65bd789876a5541d9b8d1bec06f435f064",
+        "sourcePngSha256": "354304c1d222c66d4a70a91739bf44b267a4e771527c4f2fc2e9bb4371dee6f0",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/chegong/uncertain.webp",
+        "sha256": "80ec46d1d2bc91855af6e86de7bf7eb56b1c00eca0d04b6d2664530dd9f71ae0",
+        "sourcePngSha256": "8c21ab1e5256416ee85e6bf03b5564d5d5712a254b9dbff529eda32ab278d89f",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/chegong/deny.webp",
+        "sha256": "20295dcfc507f9a49cff49d59f3f6c37ee92e7ea1eecd8d7fe47b8cc7b5cf1fd",
+        "sourcePngSha256": "231b312c66dd019962e6458d17d5c8638c75396a95ccbb289172f534bc0dc01a",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "chenghuang": {
+      "allow": {
+        "path": "deities/chenghuang/allow.webp",
+        "sha256": "781fdbaad3723182957c490ea43435e4825a5bffb45f74aba097d8309b61df35",
+        "sourcePngSha256": "e0763985b4ae9a8940a7681479bb76be135771a5947d4262d022c45598ebcdd5",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/chenghuang/uncertain.webp",
+        "sha256": "cd7eafa9c0d6e9c9f98b9992310b090635166666774f252b226e9cd2fe21bfe8",
+        "sourcePngSha256": "c4bfe26ee6d91c8c8de5028a2b8c38ee023284e06d0a9d2314b78c20cb1ef89c",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/chenghuang/deny.webp",
+        "sha256": "b2bae51f36199572ec73b310a4a52074599b19e6da17369f1af78a6346917c73",
+        "sourcePngSha256": "afc66b6a8c50f6371d0e60fcf998f7835a30ef9eab9ab596b82b455a9534bd99",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "guandi": {
+      "allow": {
+        "path": "deities/guandi/allow.webp",
+        "sha256": "9f11ec3cfc3e291347d4b9dbe348020e9d164e909d7b1c857835cdbf71ff33f6",
+        "sourcePngSha256": "e43d36179f884c9716f315cdddc1579592cbb3bf06bc940cae9f628a3f27bb1f",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/guandi/uncertain.webp",
+        "sha256": "4fec6b95caa4d56b236787e7fbd4b4c23004473138c6c085ad0b8834e6e7f90c",
+        "sourcePngSha256": "e16cf38f94f46a5f7e85ffe5728f7c0e4e4483062639bf5661e2d1b8c74ad7e0",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/guandi/deny.webp",
+        "sha256": "6a07a09d14732c04e2d19e4fce69ed4b022fa0c4de83884bf4e1f814cb7142c3",
+        "sourcePngSha256": "1ff3202415888fdbbc925c199318add645731a10ca5a19bb1f0cecda64403c10",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "guanyin": {
+      "allow": {
+        "path": "deities/guanyin/allow.webp",
+        "sha256": "8d3b5613836860fd0ec9ca97cc48a744e46736fbd9e5626f3da829206095c074",
+        "sourcePngSha256": "17cdf1688ed82b5cb3d53a74b432df181111fe0c6c355055985c18f5be27a9f6",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/guanyin/uncertain.webp",
+        "sha256": "08f8478d925c893a7e5d656adde52ddb7bd1f27f66c4243b957c63b1ddd3fd6a",
+        "sourcePngSha256": "316503502d59c97cc993293e92c415eb421ec0117456d8054904d492574e7529",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/guanyin/deny.webp",
+        "sha256": "3f760523c024a62de5ba48e960b1b8058fbf7f117106fcb1d6263406d4787dc4",
+        "sourcePngSha256": "e0331181953b6ff567ad7f3fa37245b0bd9859e25253befe2a5c40be0ea52376",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "jigong": {
+      "allow": {
+        "path": "deities/jigong/allow.webp",
+        "sha256": "376f3322bf2401b97552d051815f272c9e4d970d88757f60d532b78aa739880c",
+        "sourcePngSha256": "da1eb0472086eb9217605cfbed8896867d11491424a4b31defae56b4720fda9a",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/jigong/uncertain.webp",
+        "sha256": "f8c99fe29dba83e3a44d98f2c3b4ddccc455ae043bea4220c853dd4667d862f4",
+        "sourcePngSha256": "e23f16d811993a2f5b6fe7ded3dd3882b5904d742394911b8833ac5c1a2f78ed",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/jigong/deny.webp",
+        "sha256": "310271d6eae8960ea5b5363c426aaa38c0424c863391960dd6c46673e929db77",
+        "sourcePngSha256": "18be74e6447e82421f2192c9dc9ddcb575e53f2fe4baa5ad16df4f0eed782b06",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "luzu": {
+      "allow": {
+        "path": "deities/luzu/allow.webp",
+        "sha256": "793963394ca2f460b0e4b957783606459f24053cc5b10c8258db17f145458ba8",
+        "sourcePngSha256": "edcad37324890457126905032561c2d44730596e42de8fd6e25fd1f03a4cb9bb",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/luzu/uncertain.webp",
+        "sha256": "007f963f669308e486583092038ffb1c99b1087782c89fc9ef9153487452b3e1",
+        "sourcePngSha256": "7448cfd4733ee04e8778b60371188901a1249b4bd580455263d20963efbac4f7",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/luzu/deny.webp",
+        "sha256": "98f87b37786a1b9a380fcacf874bfa1b3c6301b39ee92bc34d522a7bb1459bdf",
+        "sourcePngSha256": "17212c2e08e8a58806b382639e8c1e8aba827b19e026bcb6ed0e2cd578846b05",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "mazu": {
+      "allow": {
+        "path": "deities/mazu/allow.webp",
+        "sha256": "6195ccbf0ca302756c618ff48ef90eaed5be325d5ec8fe2ff898f6e742b8316c",
+        "sourcePngSha256": "f8173994231a13a010ff52df2d142ae270b3622e0e4711f4dc730cc77cde37e7",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/mazu/uncertain.webp",
+        "sha256": "1345021655a841f8ab63f01aabbaa084027510e522902de41c874781d899844b",
+        "sourcePngSha256": "658ba91101520351ae84b203e3daf1f4379a2c5f8c9802c6f3ee32f47363917c",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/mazu/deny.webp",
+        "sha256": "4516927f449866043c7abb1d7d749eb8b739790a268220ad8fbb157024b27058",
+        "sourcePngSha256": "6663782293e9b538906c65dcc8e150a432668551aaa33aa1e868e3729a521a33",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "nezha": {
+      "allow": {
+        "path": "deities/nezha/allow.webp",
+        "sha256": "fe4d5524694ca49cd4a4e986216fe21d8adfbdfe2052877c01b1c9d03fae8d01",
+        "sourcePngSha256": "5c7bca1228ebf69abcb97ca5d3e8dfa398d25f03d26fd3251b9ddaef7080a8d4",
+        "sourceDimensions": [
+          1073,
+          1466
+        ],
+        "provenance": "existing Nezha portrait with transparent background preparation"
+      },
+      "uncertain": {
+        "path": "deities/nezha/uncertain.webp",
+        "sha256": "24986347fa5bb96e32e362ebe6c9e2da61dbd27da6a770444e9630aba325b993",
+        "sourcePngSha256": "e4439f66bcedd8402e756a9b02337c949b734cb24d0d2bdfffcc074b5f0b007e",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "existing Nezha portrait with transparent background preparation"
+      },
+      "deny": {
+        "path": "deities/nezha/deny.webp",
+        "sha256": "b264d6454cd570f9ed3f454033994f4eb2c32e5c28054fb7384d949dfa0059c7",
+        "sourcePngSha256": "43ceac235fb0297a73b831c94186a1d20c11bebab80b0c36d5f2117444f19cc5",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "existing Nezha portrait with transparent background preparation"
+      }
+    },
+    "tudi": {
+      "allow": {
+        "path": "deities/tudi/allow.webp",
+        "sha256": "3f7e7d1a00b5e6c27256580445b60ade8ea826650b451c55ea4b3390a29a7ab2",
+        "sourcePngSha256": "61634e6bec7d043225ad950e4ccfdbb458c987648b6aebe68ece57cd08558253",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/tudi/uncertain.webp",
+        "sha256": "735e98c977c650544fea24255802ebc654c5a7a3a206b0dc45a53b28d12e3882",
+        "sourcePngSha256": "c082ee0ea9083d1c78b1799e89a91da68530f51b81294725a2e28816ac891369",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/tudi/deny.webp",
+        "sha256": "66003f656445acaf430d3e402b0c9b4780391ff079c52740228c9b1cfad04f07",
+        "sourcePngSha256": "7ee3a351e6157974d8ad251cbb3eaa9686272731d2557f8cd68b10b310b4bfa7",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "wenchang": {
+      "allow": {
+        "path": "deities/wenchang/allow.webp",
+        "sha256": "fd0efada02bbdbe195ba028f4c2d9d5e83e6f04190456e0258d471b110ff905e",
+        "sourcePngSha256": "f91518728f7e97c0f13b36b7c16d6abe320097a32b70a7d058844e21a41e2ca6",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/wenchang/uncertain.webp",
+        "sha256": "15d46bae06ba7992f1966ff5475ec35f225f12d12114418dd759188c5af22def",
+        "sourcePngSha256": "3fb85e630cff853ee3537640c1a47c6562a9827750302d7f6f1b5c78c40fec8b",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/wenchang/deny.webp",
+        "sha256": "3849f3f0b70ad48088a618a4a86683ba1ee33dc7ae6e0dbd9ab05d86dca83394",
+        "sourcePngSha256": "6a28f579837bd22f7dea90099f1647f25ba68ca3b971248717862ecd586ed402",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "wongtaisinn": {
+      "allow": {
+        "path": "deities/wongtaisinn/allow.webp",
+        "sha256": "9485cabb332c07c1c04d2e249d72a7dd1c5bb2fa96b6675d64fa5ed43cea9658",
+        "sourcePngSha256": "43ef47ad94993771dc4f389f271e16bd909e295a67b0c6e888c2a1279a9f446c",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/wongtaisinn/uncertain.webp",
+        "sha256": "4cb7fa9bcdd3657266d67dc5938090ba71e70c23f6334774a5007107d3f92e1a",
+        "sourcePngSha256": "d71dddaaf00862f17d1d1add82f484118ab9c659f4ecc9e6e45c0f2385a95019",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/wongtaisinn/deny.webp",
+        "sha256": "229d5068cbb45fdb1c083224103cdd09a53311325e792edaf4d9ef29cf00f43d",
+        "sourcePngSha256": "b714a609e73e100218e48998f27cca28df0409a6628fa528211ed51fb722fbf1",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "xuantian": {
+      "allow": {
+        "path": "deities/xuantian/allow.webp",
+        "sha256": "c23f022c3e388b0cfa5722ca1dc6bb0333cbca4962468a10855396a741f9a52f",
+        "sourcePngSha256": "8d6569b3591cc4cc9ee838457214fbb74743f7d0b0db5193e038a78c2e496cfb",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/xuantian/uncertain.webp",
+        "sha256": "c809ba919a8c3acbeb6fff3c3df0106f86db10705fd2915507bc987464a3ede5",
+        "sourcePngSha256": "71b41bd6f020c5f505b5e7268e7a691fc6a6a785ea3c8f8ec0a8ca5a6deb4819",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/xuantian/deny.webp",
+        "sha256": "5a45b53e221f1fcc3e23524aca9b57ab048de5a513ba140be1a9e14c1a504544",
+        "sourcePngSha256": "28e94485893f802c6ae19de958eb3bfb6b20c4afff05bed8c34b127a84419eed",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "yudi": {
+      "allow": {
+        "path": "deities/yudi/allow.webp",
+        "sha256": "adb489114f119d3938de15349651cdef587aa590de997f833c222ef4c22624e3",
+        "sourcePngSha256": "7efad1dd51d3dbb7c6a202d27b97363a346fc85a1a698e5d153506c579897732",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/yudi/uncertain.webp",
+        "sha256": "8db0d19f9c3746b33542482d8f2da42c317eb8d06af899eeae1039508c405b81",
+        "sourcePngSha256": "9d96d96ecb2103554638abd2ee1e2bd169ec2201f7e6bd651c5fcb738e9274be",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/yudi/deny.webp",
+        "sha256": "da9b29f01a9434e3b69c88bfc2ddb50f5a8d84275d677934c042ff64bf730148",
+        "sourcePngSha256": "a8592053748ddc11a69f93964a22ea6b9bddce8e9e7b8cf06652b191c99d9211",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "yuelao": {
+      "allow": {
+        "path": "deities/yuelao/allow.webp",
+        "sha256": "191286819b1cfafaa485fa37aff39772b7cf435174cf89d5b38a2b56660e3969",
+        "sourcePngSha256": "688c51c8345ace7448715bfbaf46af40d481f88108d4878e99300209b3412355",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/yuelao/uncertain.webp",
+        "sha256": "11d210e13bfcbb2ebc200c90186ef7c5050425fe1bd0ad87c736e7e29ce699e9",
+        "sourcePngSha256": "b61137482668e36474fbc53f6159ac743076d705e842fa87a1706745aa69d079",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/yuelao/deny.webp",
+        "sha256": "87e85889b3dd7ce5b0afe53c1bc1b57453e6c384953a17659de73aef2bdcad84",
+        "sourcePngSha256": "9c9a9ea57c13efb61990e27047331bb88f58de43e2a06d886c5d77df0622a9d7",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    },
+    "zhuge": {
+      "allow": {
+        "path": "deities/zhuge/allow.webp",
+        "sha256": "8d8fe20b0713d526a80056f53dba3ede0fd3775bcd49b85c92e9f3244d762a20",
+        "sourcePngSha256": "8862680893b875e50776edee9740a37bab7b4aae87e9c0b2f63f5ee9a5e398c9",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "uncertain": {
+        "path": "deities/zhuge/uncertain.webp",
+        "sha256": "bab7fdb5ecadbd5c517dc59bf60c807e92f3d418dfb5e87db53df0f893bbe8c1",
+        "sourcePngSha256": "3ab3882a0514cbf19d4e7f3912ba066baf4d16c9376f45383f3b5cb8014e43c8",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      },
+      "deny": {
+        "path": "deities/zhuge/deny.webp",
+        "sha256": "be6ef5f900c9a772e27d3e04cb4e777f028ac1d03ac4d276b4131f97388e181d",
+        "sourcePngSha256": "f9e0fb7d7df688c10838604c6cab9ebe808ee10c57baf25b7222543c47bd6733",
+        "sourceDimensions": [
+          1122,
+          1402
+        ],
+        "provenance": "ImageGen matched to the directory portrait"
+      }
+    }
+  }
+}

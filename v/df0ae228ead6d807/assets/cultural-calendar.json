@@ -1,0 +1,437 @@
+[
+  {
+    "event_id": "event-1",
+    "name": "除夕",
+    "calendar": "lunar",
+    "month": 12,
+    "day": 30,
+    "date_rule": "lunar_year_end",
+    "deity_id": null,
+    "target_module": [
+      "sign",
+      "jiao"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "臺灣交通部觀光署《年節習俗》 https://www.taiwan.net.tw/m1.aspx?sNo=0020552",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-2",
+    "name": "春节",
+    "calendar": "lunar",
+    "month": 1,
+    "day": 1,
+    "date_rule": "fixed",
+    "deity_id": null,
+    "target_module": [
+      "sign",
+      "jiao"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "臺灣交通部觀光署《年節習俗》 https://www.taiwan.net.tw/m1.aspx?sNo=0020552",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-3",
+    "name": "元宵",
+    "calendar": "lunar",
+    "month": 1,
+    "day": 15,
+    "date_rule": "fixed",
+    "deity_id": null,
+    "target_module": [
+      "jiao"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "臺灣交通部觀光署《年節習俗》 https://www.taiwan.net.tw/m1.aspx?sNo=0020552",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-4",
+    "name": "迎财神",
+    "calendar": "lunar",
+    "month": 1,
+    "day": 5,
+    "date_rule": "fixed",
+    "deity_id": "caishen",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "新北市政府《正月初五迎財神》 https://www.ntpc.gov.tw/ch/home.jsp?dataserno=202602210002&id=28",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-5",
+    "name": "七夕",
+    "calendar": "lunar",
+    "month": 7,
+    "day": 7,
+    "date_rule": "fixed",
+    "deity_id": "yuelao",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "國史館臺灣文獻館《七夕》 https://www.th.gov.tw/Epaper_Content/237/8558/",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-6",
+    "name": "中秋",
+    "calendar": "lunar",
+    "month": 8,
+    "day": 15,
+    "date_rule": "fixed",
+    "deity_id": null,
+    "target_module": [
+      "sign",
+      "jiao"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "臺灣交通部觀光署《年節習俗》 https://www.taiwan.net.tw/m1.aspx?sNo=0020552",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-7",
+    "name": "世界塔罗日",
+    "calendar": "solar",
+    "month": 5,
+    "day": 25,
+    "date_rule": "fixed",
+    "deity_id": null,
+    "target_module": [
+      "tarot"
+    ],
+    "region_tradition": "国际塔罗社群",
+    "source": "Tarosophy Tarot Association https://www.tarotassociation.net/world-tarot-day/",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-8",
+    "name": "關聖帝君聖誕",
+    "calendar": "lunar",
+    "month": 6,
+    "day": 24,
+    "date_rule": "fixed",
+    "deity_id": "guandi",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "花莲县玉里镇公所《协天宫》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-9",
+    "name": "觀音菩薩聖誕",
+    "calendar": "lunar",
+    "month": 2,
+    "day": 19,
+    "date_rule": "fixed",
+    "deity_id": "guanyin",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "艋舺龙山寺文化资料",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-10",
+    "name": "觀音菩薩成道",
+    "calendar": "lunar",
+    "month": 6,
+    "day": 19,
+    "date_rule": "fixed",
+    "deity_id": "guanyin",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "艋舺龙山寺文化资料",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-11",
+    "name": "觀音菩薩出家",
+    "calendar": "lunar",
+    "month": 9,
+    "day": 19,
+    "date_rule": "fixed",
+    "deity_id": "guanyin",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "艋舺龙山寺文化资料",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-12",
+    "name": "黃大仙寶誕",
+    "calendar": "lunar",
+    "month": 8,
+    "day": 23,
+    "date_rule": "fixed",
+    "deity_id": "wongtaisinn",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "香港相关宫庙",
+    "source": "香港啬色园黄大仙师宝诞",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-13",
+    "name": "呂祖聖誕",
+    "calendar": "lunar",
+    "month": 4,
+    "day": 14,
+    "date_rule": "fixed",
+    "deity_id": "luzu",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台湾艺术教育馆《台湾重要民俗活动》吕洞宾诞辰条",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-14",
+    "name": "月老聖誕",
+    "calendar": "lunar",
+    "month": 8,
+    "day": 15,
+    "date_rule": "fixed",
+    "deity_id": "yuelao",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台中天后宫年度庆典",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-15",
+    "name": "媽祖聖誕",
+    "calendar": "lunar",
+    "month": 3,
+    "day": 23,
+    "date_rule": "fixed",
+    "deity_id": "mazu",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台湾行政院《宗教礼俗》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-16",
+    "name": "文昌帝君聖誕",
+    "calendar": "lunar",
+    "month": 2,
+    "day": 3,
+    "date_rule": "fixed",
+    "deity_id": "wenchang",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "新竹普天宫庆典表",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-17",
+    "name": "武財神趙公明聖誕",
+    "calendar": "lunar",
+    "month": 3,
+    "day": 15,
+    "date_rule": "fixed",
+    "deity_id": "caishen",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台中广天宫《關於廣天宮》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-18",
+    "name": "土地公聖誕",
+    "calendar": "lunar",
+    "month": 2,
+    "day": 2,
+    "date_rule": "fixed",
+    "deity_id": "tudi",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "大里区志《宗教礼俗》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-19",
+    "name": "濟公活佛佛辰",
+    "calendar": "lunar",
+    "month": 2,
+    "day": 2,
+    "date_rule": "fixed",
+    "deity_id": "jigong",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "新竹普天宫庆典表",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-20",
+    "name": "玄天上帝聖誕",
+    "calendar": "lunar",
+    "month": 3,
+    "day": 3,
+    "date_rule": "fixed",
+    "deity_id": "xuantian",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台中天后宫年度庆典",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-21",
+    "name": "車公誕暨求歲籤",
+    "calendar": "lunar",
+    "month": 1,
+    "day": 2,
+    "date_rule": "fixed",
+    "deity_id": "chegong",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "香港相关宫庙",
+    "source": "香港华人庙宇委员会《沙田车公庙》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-22",
+    "name": "玉皇上帝聖誕",
+    "calendar": "lunar",
+    "month": 1,
+    "day": 9,
+    "date_rule": "fixed",
+    "deity_id": "yudi",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台湾行政院《宗教礼俗》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-23",
+    "name": "嘉義城隍誕",
+    "calendar": "lunar",
+    "month": 8,
+    "day": 2,
+    "date_rule": "fixed",
+    "deity_id": "chenghuang",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "嘉义城隍庙《夯枷祈福》及庙史",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-24",
+    "name": "霞海城隍誕",
+    "calendar": "lunar",
+    "month": 5,
+    "day": 13,
+    "date_rule": "fixed",
+    "deity_id": "chenghuang",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "霞海传统与现有嘉义签系映射待核实",
+    "source": "",
+    "verification_status": "pending",
+    "enabled": false
+  },
+  {
+    "event_id": "event-25",
+    "name": "諸葛孔明誕",
+    "calendar": "lunar",
+    "month": 7,
+    "day": 23,
+    "date_rule": "fixed",
+    "deity_id": "zhuge",
+    "target_module": [
+      "sign"
+    ],
+    "region_tradition": "待核实",
+    "source": "",
+    "verification_status": "pending",
+    "enabled": false
+  },
+  {
+    "event_id": "event-26",
+    "name": "哪吒三太子聖誕",
+    "calendar": "lunar",
+    "month": 9,
+    "day": 9,
+    "date_rule": "fixed",
+    "deity_id": "nezha",
+    "target_module": [
+      "jiao"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "台南市新营区公所《太子宫》",
+    "verification_status": "verified",
+    "enabled": true
+  },
+  {
+    "event_id": "event-27",
+    "name": "保生大帝聖誕",
+    "calendar": "lunar",
+    "month": 3,
+    "day": 15,
+    "date_rule": "fixed",
+    "deity_id": "baosheng",
+    "target_module": [
+      "jiao"
+    ],
+    "region_tradition": "台湾年俗或所列宫庙",
+    "source": "大龙峒保安宫沿革",
+    "verification_status": "verified",
+    "enabled": true
+  }
+]

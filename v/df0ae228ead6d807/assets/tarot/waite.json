@@ -1,0 +1,1484 @@
+[
+  {
+    "id": 0,
+    "name": "The Fool",
+    "title": "愚者",
+    "up": {
+      "en": "Folly, mania, extravagance, intoxication, delirium, frenzy, bewrayment.",
+      "section": 3,
+      "zh": "愚行、狂躁、挥霍、醉酒、谵妄、癫狂、背叛。",
+      "plain": "当眼前的选择令人激动，先做一件风险较小的事。",
+      "theme": "审慎试探"
+    },
+    "rev": {
+      "en": "Negligence, absence, distribution, carelessness, apathy, nullity, vanity.",
+      "section": 3,
+      "zh": "疏忽、缺席、分配、粗心大意、冷漠、虚无、虚荣。",
+      "plain": "若你正感到空虚或散漫，试着把注意力收回到眼前的一件小事上。",
+      "theme": "回归当下"
+    }
+  },
+  {
+    "id": 1,
+    "name": "The Magician",
+    "title": "魔术师",
+    "up": {
+      "en": "Skill, diplomacy, address, subtlety; sickness, pain, loss, disaster, snares of enemies; self-confidence, will; the Querent, if male.",
+      "section": 3,
+      "zh": "技巧、圆融、应对才干、机巧；疾病、痛苦、损失、灾祸、敌人的陷阱；自信、意志；问者若为男性，则指问者本人。",
+      "plain": "当你需要运用智慧去化解冲突时，也要警惕自己是否因过度自信而陷入新的困境。",
+      "theme": "智勇双全"
+    },
+    "rev": {
+      "en": "Physician, Magus, mental disease, disgrace, disquiet.",
+      "section": 3,
+      "zh": "医生、魔法师、精神疾病、耻辱、不安。",
+      "plain": "面对内心的混乱或外界的压力，或许你需要寻求专业的帮助来理清思绪。",
+      "theme": "寻求专业"
+    }
+  },
+  {
+    "id": 2,
+    "name": "The High Priestess",
+    "title": "女祭司",
+    "up": {
+      "en": "Secrets, mystery, the future as yet unrevealed; the woman who interests the Querent, if male; the Querent herself, if female; silence, tenacity; mystery, wisdom, science.",
+      "section": 3,
+      "zh": "秘密、神秘、尚未揭示的未来；问者若为男性，指令他感兴趣的女子；问者若为女性，指她本人；沉默、坚韧；神秘、智慧、科学。",
+      "plain": "在信息不足时保持耐心与专注，往往能帮助你更清晰地看到事情的本质。",
+      "theme": "静心洞察"
+    },
+    "rev": {
+      "en": "Passion, moral or physical ardor, conceit, surface knowledge.",
+      "section": 3,
+      "zh": "激情、道德或肉体的狂热、自负、表面知识。",
+      "plain": "如果热情让你失去理智，不妨先停下来审视自己的动机是否纯粹。",
+      "theme": "节制热情"
+    }
+  },
+  {
+    "id": 3,
+    "name": "The Empress",
+    "title": "女皇",
+    "up": {
+      "en": "Fruitfulness, action, initiative, length of days; the unknown, clandestine; also difficulty, doubt, ignorance.",
+      "section": 3,
+      "zh": "丰饶、行动、主动性、长寿；未知、隐秘；同时也意味着困难、怀疑、无知。",
+      "plain": "在充满不确定性的环境中，主动迈出第一步往往比等待答案更有力量。",
+      "theme": "主动探索"
+    },
+    "rev": {
+      "en": "Light, truth, the unravelling of involved matters, public rejoicings; according to another reading, vacillation.",
+      "section": 3,
+      "zh": "光明、真相、复杂事务得以理清、众人的欢庆；另一说为摇摆不定。",
+      "plain": "当迷雾散去，真相浮现之时，请准备好拥抱那份清晰带来的喜悦。",
+      "theme": "豁然开朗"
+    }
+  },
+  {
+    "id": 4,
+    "name": "The Emperor",
+    "title": "皇帝",
+    "up": {
+      "en": "Stability, power, protection, realization; a great person; aid, reason, conviction; also authority and will.",
+      "section": 3,
+      "zh": "稳定、权力、保护、实现；一位伟大的人物；援助、理性、信念；亦指权威与意志。",
+      "plain": "当局面需要稳固时，以坚定的判断力承担责任，而非仅凭情感行事。",
+      "theme": "秩序与担当"
+    },
+    "rev": {
+      "en": "Benevolence, compassion, credit; also confusion to enemies, obstruction, immaturity.",
+      "section": 3,
+      "zh": "仁慈、慈悲、信誉；亦指敌人的困惑、阻碍、不成熟。",
+      "plain": "过度心软或依赖他人可能带来混乱，需重新审视自身成长的边界。",
+      "theme": "柔弱的代价"
+    }
+  },
+  {
+    "id": 5,
+    "name": "The Hierophant",
+    "title": "教皇",
+    "up": {
+      "en": "Marriage, alliance, captivity, servitude; by another account, mercy and goodness; inspiration; the man to whom the Querent has recourse.",
+      "section": 3,
+      "zh": "婚姻、联盟、囚禁、奴役；另一说法为怜悯与善良；启示；问事者求助之人。",
+      "plain": "在寻求支持时，需分辨是真正的指引还是被动的依附关系。",
+      "theme": "求助的界限"
+    },
+    "rev": {
+      "en": "Society, good understanding, concord, over-kindness, weakness.",
+      "section": 3,
+      "zh": "社会、良好理解、和谐、过分仁慈、软弱。",
+      "plain": "一味追求表面和谐而忽视原则，往往导致内在力量的流失。",
+      "theme": "失衡的善意"
+    }
+  },
+  {
+    "id": 6,
+    "name": "The Lovers",
+    "title": "恋人",
+    "up": {
+      "en": "Attraction, love, beauty, trials overcome.",
+      "section": 3,
+      "zh": "吸引、爱、美、克服的考验。",
+      "plain": "面对强烈的情感牵引，先确认这是否是你真正想要的方向。",
+      "theme": "爱的试炼"
+    },
+    "rev": {
+      "en": "Failure, foolish designs. Another account speaks of marriage frustrated and contrarieties of all kinds.",
+      "section": 3,
+      "zh": "失败、愚蠢的设计。另一说法指婚姻受挫及各种矛盾。",
+      "plain": "若计划基于冲动而非深思，结果往往伴随失望与冲突。",
+      "theme": "冲动的风险"
+    }
+  },
+  {
+    "id": 7,
+    "name": "The Chariot",
+    "title": "战车",
+    "up": {
+      "en": "Succor, providence; also war, triumph, presumption, vengeance, trouble.",
+      "section": 3,
+      "zh": "援助、天命；亦指战争、胜利、自负、复仇、麻烦。",
+      "plain": "行动前需区分是正当的追求还是带有攻击性的执念。",
+      "theme": "行动的锋芒"
+    },
+    "rev": {
+      "en": "Riot, quarrel, dispute, litigation, defeat.",
+      "section": 3,
+      "zh": "骚乱、争吵、争执、诉讼、失败。",
+      "plain": "当沟通陷入僵局，继续对抗只会加剧裂痕，需寻找新的解决路径。",
+      "theme": "冲突的泥潭"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Strength",
+    "title": "力量",
+    "up": {
+      "en": "Power, energy, action, courage, magnanimity; also complete success and honors.",
+      "section": 3,
+      "zh": "力量、活力、行动、勇气、宽宏；也指彻底的成功与荣誉。",
+      "plain": "当你感到内在动力充沛时，可大胆推进目标并争取认可。",
+      "theme": "积极进取"
+    },
+    "rev": {
+      "en": "Despotism, abuse of power, weakness, discord, sometimes even disgrace.",
+      "section": 3,
+      "zh": "暴政、权力的滥用、软弱、不和谐，有时甚至导致耻辱。",
+      "plain": "若察觉自身或他人过度控制，需反思如何平衡权威与尊重。",
+      "theme": "权力失衡"
+    }
+  },
+  {
+    "id": 9,
+    "name": "The Hermit",
+    "title": "隐士",
+    "up": {
+      "en": "Prudence, circumspection; also and especially treason, dissimulation, roguery, corruption.",
+      "section": 3,
+      "zh": "审慎、周详；也特别指背叛、掩饰、欺诈、腐败。",
+      "plain": "面对复杂局面时，既要保持警觉，也要警惕隐藏的不善意图。",
+      "theme": "隐蔽风险"
+    },
+    "rev": {
+      "en": "Concealment, disguise, policy, fear, unreasoned caution.",
+      "section": 3,
+      "zh": "隐匿、伪装、策略、恐惧、未经理性的谨慎。",
+      "plain": "当内心充满疑虑时，试着区分合理的防备与过度的焦虑。",
+      "theme": "心理防御"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Wheel of Fortune",
+    "title": "命运之轮",
+    "up": {
+      "en": "Destiny, fortune, success, elevation, luck, felicity.",
+      "section": 3,
+      "zh": "命运、运气、成功、提升、机遇、幸福。",
+      "plain": "在顺境中保持感恩，同时为未来的变化做好准备。",
+      "theme": "顺势而行"
+    },
+    "rev": {
+      "en": "Increase, abundance, superfluity.",
+      "section": 3,
+      "zh": "增加、丰裕、过剩。",
+      "plain": "资源过多时，思考如何精简以维持平衡与可持续。",
+      "theme": "适度节制"
+    }
+  },
+  {
+    "id": 11,
+    "name": "Justice",
+    "title": "正义",
+    "up": {
+      "en": "Equity, rightness, probity, executive; triumph of the deserving side in law.",
+      "section": 3,
+      "zh": "公平、公正、廉正、执行；在法律上有理的一方获胜。",
+      "plain": "坚持原则与公正，相信正义终将得到应有的回应。",
+      "theme": "公道自在人心"
+    },
+    "rev": {
+      "en": "Law in all its departments, legal complications, bigotry, bias, excessive severity.",
+      "section": 3,
+      "zh": "法律的所有部门、法律上的复杂情况、偏私、偏见、过分的严厉。",
+      "plain": "面对制度或规则的压力时，审视是否存在不公或僵化之处。",
+      "theme": "规则困境"
+    }
+  },
+  {
+    "id": 12,
+    "name": "The Hanged Man",
+    "title": "倒吊人",
+    "up": {
+      "en": "Wisdom, circumspection, discernment, trials, sacrifice, intuition, divination, prophecy.",
+      "section": 3,
+      "zh": "智慧、审慎、明辨、试炼、牺牲、直觉、占卜、预言。",
+      "plain": "在艰难抉择中保持清醒，以内在的洞察力代替冲动。",
+      "theme": "洞察与克制"
+    },
+    "rev": {
+      "en": "Selfishness, the crowd, body politic.",
+      "section": 3,
+      "zh": "自私、人群、政治身体。",
+      "plain": "警惕群体情绪对个体判断的裹挟，避免随波逐流。",
+      "theme": "独立于众"
+    }
+  },
+  {
+    "id": 13,
+    "name": "Death",
+    "title": "死神",
+    "up": {
+      "en": "End, mortality, destruction, corruption; also, for a man, the loss of a benefactor; for a woman, many contrarieties; for a maid, failure of marriage projects.",
+      "section": 3,
+      "zh": "终结、死亡、毁灭、腐坏；也指男子失去恩人、女子遇上诸多阻碍、未婚女子的婚事落空。",
+      "plain": "面对不可逆的变化或失去，需重新审视依赖关系与生活方向。",
+      "theme": "转变与释放"
+    },
+    "rev": {
+      "en": "Inertia, sleep, lethargy, petrifaction, somnambulism; hope destroyed.",
+      "section": 3,
+      "zh": "惰性、睡眠、昏沉、石化、梦游；希望被摧毁。",
+      "plain": "当动力停滞且前景黯淡时，需主动打破僵局以重燃生机。",
+      "theme": "停滞之困"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Temperance",
+    "title": "节制",
+    "up": {
+      "en": "Economy, moderation, frugality, management, accommodation.",
+      "section": 3,
+      "zh": "节俭、节制、节约、管理、调和。",
+      "plain": "在资源有限或冲突并存时，寻求平衡点以维持稳定。",
+      "theme": "平衡与节制"
+    },
+    "rev": {
+      "en": "Things connected with churches, religions, sects, the priesthood, sometimes even the priest who will marry the Querent; also disunion, unfortunate combinations, competing interests.",
+      "section": 3,
+      "zh": "与教会、宗教、教派、神职人员有关的事项，有时甚至包括将要与问者结婚的神职人员；此外还有不和谐、不幸的结合、利益冲突。",
+      "plain": "审视信仰或权威机构带来的束缚，注意人际或利益上的对立。",
+      "theme": "信仰与冲突"
+    }
+  },
+  {
+    "id": 15,
+    "name": "The Devil",
+    "title": "恶魔",
+    "up": {
+      "en": "Ravage, violence, vehemence, extraordinary efforts, force, fatality; that which is predestined but is not for this reason evil.",
+      "section": 3,
+      "zh": "蹂躏、暴力、猛烈、非凡的努力、力量、命运性；那是预定好的，但并非因此就是邪恶的。",
+      "plain": "直面强大的外部压力或宿命般的挑战，将其视为必要的磨砺而非单纯的恶。",
+      "theme": "命运的考验"
+    },
+    "rev": {
+      "en": "Evil fatality, weakness, pettiness, blindness.",
+      "section": 3,
+      "zh": "邪恶的命运、虚弱、卑鄙、盲目。",
+      "plain": "警惕消极心态或盲从带来的危害，恢复自主判断力。",
+      "theme": "觉醒与清醒"
+    }
+  },
+  {
+    "id": 16,
+    "name": "The Tower",
+    "title": "高塔",
+    "up": {
+      "en": "Misery, distress, indigence, adversity, calamity, disgrace, deception, ruin. It is a card in particular of unforeseen catastrophe.",
+      "section": 3,
+      "zh": "苦难、痛苦、贫困、逆境、灾祸、耻辱、欺骗、毁灭。它是一张特别关于未预见的灾难的牌。",
+      "plain": "当危机突然降临，先承认失控感，再寻找可掌控的下一步。",
+      "theme": "突发冲击"
+    },
+    "rev": {
+      "en": "According to one account, the same in a lesser degree; also oppression, imprisonment, tyranny.",
+      "section": 3,
+      "zh": "据一种说法，与正位相同，只是程度较轻；也指压迫、监禁、暴政。",
+      "plain": "面对持续的压力或束缚，试着区分外部限制与内在恐惧。",
+      "theme": "压迫释放"
+    }
+  },
+  {
+    "id": 17,
+    "name": "The Star",
+    "title": "星星",
+    "up": {
+      "en": "Loss, theft, privation, abandonment; another reading says—hope and bright prospects.",
+      "section": 3,
+      "zh": "损失、盗窃、剥夺、被遗弃；另一种解读说——希望与光明前景。",
+      "plain": "在失去之后，问自己是否愿意为新的可能留出空间。",
+      "theme": "失落重生"
+    },
+    "rev": {
+      "en": "Arrogance, haughtiness, impotence.",
+      "section": 3,
+      "zh": "傲慢、自矜、无力。",
+      "plain": "当高处的光环让你忽视脚下，先承认局限再谈行动。",
+      "theme": "谦抑"
+    }
+  },
+  {
+    "id": 18,
+    "name": "The Moon",
+    "title": "月亮",
+    "up": {
+      "en": "Hidden enemies, danger, calumny, darkness, terror, deception, occult forces, error.",
+      "section": 3,
+      "zh": "隐藏的敌人、危险、诽谤、黑暗、恐惧、欺骗、隐秘力量、错误。",
+      "plain": "在模糊不清时，先确认事实，再决定如何行动。",
+      "theme": "迷雾辨真"
+    },
+    "rev": {
+      "en": "Instability, inconstancy, silence, lesser degrees of deception and error.",
+      "section": 3,
+      "zh": "不稳定、无常、沉默、程度较低的欺骗和错误。",
+      "plain": "当情绪摇摆不定，试着写下当前最确定的一个事实。",
+      "theme": "稳定内心"
+    }
+  },
+  {
+    "id": 19,
+    "name": "The Sun",
+    "title": "太阳",
+    "up": {
+      "en": "Material happiness, fortunate marriage, contentment.",
+      "section": 3,
+      "zh": "物质幸福、幸运的婚姻、满足。",
+      "plain": "在获得顺遂时，留意哪些快乐值得长期保持。",
+      "theme": "圆满知足"
+    },
+    "rev": {
+      "en": "The same in a lesser sense.",
+      "section": 3,
+      "zh": "同一含义，但程度较轻。",
+      "plain": "在顺境中感到不足时，检查是否忽略了已有的收获。",
+      "theme": "知足审视"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Judgement",
+    "title": "审判",
+    "up": {
+      "en": "Change of position, renewal, outcome. Another account specifies total loss through lawsuit.",
+      "section": 3,
+      "zh": "处境改变、更新、结局。另一说特指因诉讼而尽失。",
+      "plain": "当局面发生转变，审视最终的得失是否值得承担。",
+      "theme": "变局"
+    },
+    "rev": {
+      "en": "Weakness, pusillanimity, simplicity; also deliberation, decision, sentence.",
+      "section": 3,
+      "zh": "软弱、怯懦、单纯；也指审议、决定、判决。",
+      "plain": "在犹豫不决或面对不公裁决时，需重新评估自己的立场与勇气。",
+      "theme": "迟疑"
+    }
+  },
+  {
+    "id": 21,
+    "name": "The World",
+    "title": "世界",
+    "up": {
+      "en": "Assured success, recompense, voyage, route, emigration, flight, change of place.",
+      "section": 3,
+      "zh": "确凿的成功、报偿、航行、路线、移民、逃离、地点变更。",
+      "plain": "旅程或计划接近圆满，思考下一步是继续前行还是转向新领域。",
+      "theme": "圆满"
+    },
+    "rev": {
+      "en": "Inertia, fixity, stagnation, permanence.",
+      "section": 3,
+      "zh": "惰性、固定、停滞、持久不变。",
+      "plain": "感到被困于现状时，寻找打破僵局的具体行动。",
+      "theme": "停滞"
+    }
+  },
+  {
+    "id": 22,
+    "name": "Ace of Wands",
+    "title": "权杖王牌",
+    "up": {
+      "en": "Creation, invention, enterprise, the powers which result in these; principle, beginning, source; birth, family, origin, and in a sense the virility which is behind them; the starting point of enterprises; according to another account, money, fortune, inheritance.",
+      "section": 2,
+      "zh": "创造、发明、事业、导致这些结果的权力；原则、开端、源头；出生、家族、起源，以及在此意义上支撑它们的男性气概；事业的起点；据另一说法，金钱、财富、遗产。",
+      "plain": "新项目或新想法萌发时，确认其背后的动机与资源是否充足。",
+      "theme": "起源"
+    },
+    "rev": {
+      "en": "Fall, decadence, ruin, perdition, to perish; also a certain clouded joy.",
+      "section": 2,
+      "zh": "坠落、衰败、毁灭、丧尽天亡、死亡；亦指某种被遮蔽的喜悦。",
+      "plain": "热情消退或计划受挫时，反思是否因盲目乐观而忽视了潜在风险。",
+      "theme": "幻灭"
+    }
+  },
+  {
+    "id": 23,
+    "name": "Two of Wands",
+    "title": "权杖二",
+    "up": {
+      "en": "Between the alternative readings there is no marriage possible; on the one hand, riches, fortune, magnificence; on the other, physical suffering, disease, chagrin, sadness, mortification. The design gives one suggestion; here is a lord overlooking his dominion and alternately contemplating a globe; it looks like the malady, the mortification, the sadness of Alexander amidst the grandeur of this world's wealth.",
+      "section": 2,
+      "zh": "在两种解读之间不存在婚姻的可能；一方面，富有、财富、宏伟；另一方面，身体痛苦、疾病、苦恼、悲伤、屈辱。图案给出一个提示：这里是一位领主俯瞰他的领地，交替地凝视着一个地球球体；它看起来像是亚历山大大帝在这个世界财富的宏伟中，伴随着疾病、屈辱和悲伤。",
+      "plain": "在追求宏大目标与承受个人代价之间权衡，思考成功的真实成本。",
+      "theme": "权衡"
+    },
+    "rev": {
+      "en": "Surprise, wonder, enchantment, emotion, trouble, fear.",
+      "section": 2,
+      "zh": "惊讶、惊奇、迷住、情绪波动、麻烦、恐惧。",
+      "plain": "面对突如其来的变化或强烈情感冲击时，先稳定心神再做出反应。",
+      "theme": "惊扰"
+    }
+  },
+  {
+    "id": 24,
+    "name": "Three of Wands",
+    "title": "权杖三",
+    "up": {
+      "en": "He symbolizes established strength, enterprise, effort, trade, commerce, discovery; those are his ships, bearing his merchandise, which are sailing over the sea. The card also signifies able co-operation in business, as if the successful merchant prince were looking from his side towards yours with a view to help you.",
+      "section": 2,
+      "zh": "他象征着已确立的力量、事业、努力、贸易、商业、发现；那些是他的船只，载着他的货物，正航行于海上。这张牌也象征在商业中能干的协作，仿佛成功的商王从他的那一侧望向你的那一侧，意在帮助你。",
+      "plain": "当合作机会出现时，可主动寻求与实力强者的互利联结。",
+      "theme": "商业协作"
+    },
+    "rev": {
+      "en": "The end of troubles, suspension or cessation of adversity, toil and disappointment.",
+      "section": 2,
+      "zh": "troubles的终结，逆境、辛劳和失望的中断或停止。",
+      "plain": "困境可能暂时停滞，适合暂停挣扎以观察局势变化。",
+      "theme": "逆境中断"
+    }
+  },
+  {
+    "id": 25,
+    "name": "Four of Wands",
+    "title": "权杖四",
+    "up": {
+      "en": "They are for once almost on the surface—country life, haven of refuge, a species of domestic harvest-home, repose, concord, harmony, prosperity, peace, and the perfected work of these.",
+      "section": 2,
+      "zh": "它们几乎已经浮出水面——乡村生活、避难所、一种家庭收获之家的类型、安宁、和谐、和睦、繁荣、和平，以及这些事物的完善成果。",
+      "plain": "生活趋于安稳，家庭与事业均显圆满，是享受平静成果的时期。",
+      "theme": "安居乐业"
+    },
+    "rev": {
+      "en": "The meaning remains unaltered; it is prosperity, increase, felicity, beauty, embellishment.",
+      "section": 2,
+      "zh": "其含义保持不变；它是繁荣、增长、幸福、美、装饰。",
+      "plain": "虽处境平稳，但内在的富足与美好仍在持续积累。",
+      "theme": "内在丰盈"
+    }
+  },
+  {
+    "id": 26,
+    "name": "Five of Wands",
+    "title": "权杖五",
+    "up": {
+      "en": "Imitation, as, for example, sham fight, but also the strenuous competition and struggle of the search after riches and fortune. In this sense it connects with the battle of life. Hence some attributions say that it is a card of gold, gain, opulence.",
+      "section": 2,
+      "zh": "模仿，如模拟争斗，也指在追求财富与好运中激烈竞争、奋力拼搏。这层意思与人生的搏斗相连。因此也有人把此牌和黄金、收益、富足联系起来。",
+      "plain": "面对目标需警惕表面模仿，应投身真实的奋斗以获取实质回报。",
+      "theme": "真实奋斗"
+    },
+    "rev": {
+      "en": "Litigation, disputes, trickery, contradiction.",
+      "section": 2,
+      "zh": "诉讼、争端、诡计、矛盾。",
+      "plain": "人际冲突或法律纠纷可能加剧，需谨慎处理分歧。",
+      "theme": "纷争诡计"
+    }
+  },
+  {
+    "id": 27,
+    "name": "Six of Wands",
+    "title": "权杖六",
+    "up": {
+      "en": "The card has been so designed that it can cover several significations; on the surface, it is a victor triumphing, but it is also great news, such as might be carried in state by the King's courier; it is expectation crowned with its own desire, the crown of hope, and so forth.",
+      "section": 2,
+      "zh": "这张牌的设计使其能涵盖多种含义；表面上，它是一个凯旋的胜利者，但它也是大新闻，如国王信使所能携带的；它是期望加冕于自身的欲望，希望的冠冕，等等。",
+      "plain": "好消息即将揭晓，期待之事有望实现，可保持信心。",
+      "theme": "凯旋消息"
+    },
+    "rev": {
+      "en": "Apprehension, fear, as of a victorious enemy at the gate; treachery, disloyalty, as of gates being opened to the enemy; also indefinite delay.",
+      "section": 2,
+      "zh": "恐惧、害怕，如同胜利敌人在门口；背叛、不忠，如同大门向敌人敞开；也有不确定的延迟。",
+      "plain": "警惕潜在的威胁或背叛，避免过早放松警惕。",
+      "theme": "戒备危机"
+    }
+  },
+  {
+    "id": 28,
+    "name": "Seven of Wands",
+    "title": "权杖七",
+    "up": {
+      "en": "It is a card of valor, for, on the surface, six are attacking one, who has, however, the vantage position. On the intellectual plane, it signifies discussion, wordy strife; in business—negotiations, war of trade, barter, competition. It is further a card of success, for the combatant is on the top and his enemies may be unable to reach him.",
+      "section": 2,
+      "zh": "这是一张勇气之牌，因为表面上六人正在攻击一人，然而此人占据有利地势。在智识层面，它象征讨论、言语纷争；在商业上——谈判、贸易战争、易货、竞争。它进一步是一张成功之牌，因为战斗者位于高处，其敌人可能无法触及他。",
+      "plain": "当众人围攻时，先确认自己是否站在高地。若局面看似不利，可借高位争取谈判筹码。",
+      "theme": "高位博弈"
+    },
+    "rev": {
+      "en": "Perplexity, embarrassments, anxiety. It is also a caution against indecision.",
+      "section": 2,
+      "zh": "困惑、尴尬、焦虑。它也是对犹豫不决的警告。",
+      "plain": "感到被多方压力夹击时，避免仓促决定。先厘清核心矛盾再行动。",
+      "theme": "决断困境"
+    }
+  },
+  {
+    "id": 29,
+    "name": "Eight of Wands",
+    "title": "权杖八",
+    "up": {
+      "en": "Activity in undertakings, the path of such activity, swiftness, as that of an express messenger; great haste, great hope, speed towards an end which promises assured felicity; generally, that which is on the move; also the arrows of love.",
+      "section": 2,
+      "zh": "事业中的活跃，此类活动的路径，迅疾如特快信使；极大的匆忙、极大的希望，奔向预示着确定幸福的终点；一般而言，指正在移动的事物；也是爱情的箭矢。",
+      "plain": "事情正快速推进时，保持专注而非盲目加速。用清晰目标校准速度方向。",
+      "theme": "急速前行"
+    },
+    "rev": {
+      "en": "Arrows of jealousy, internal dispute, stingings of conscience, quarrels; and domestic disputes for persons who are married.",
+      "section": 2,
+      "zh": "嫉妒之箭、内部争论、良心的刺痛、争吵；以及已婚者的家庭纠纷。",
+      "plain": "关系紧张时，警惕内心投射的恶意。暂停指责，先倾听对方真实需求。",
+      "theme": "内耗纠葛"
+    }
+  },
+  {
+    "id": 30,
+    "name": "Nine of Wands",
+    "title": "权杖九",
+    "up": {
+      "en": "The card signifies strength in opposition. If attacked, the person will meet an onslaught boldly; and his build shows that he may prove a formidable antagonist. With this main significance there are all its possible adjuncts—delay, suspension, adjournment.",
+      "section": 2,
+      "zh": "此牌象征对抗中的力量。若受攻击，此人将勇敢地迎战猛袭；且其体格显示他可能成为 formidable 的对手。以此为主要意义，还有其所有可能的伴随项——延迟、暂停、休会。",
+      "plain": "面对冲突时，展现坚定立场但保留退路。适时暂停可化解僵局。",
+      "theme": "强硬对峙"
+    },
+    "rev": {
+      "en": "Obstacles, adversity, calamity.",
+      "section": 2,
+      "zh": "障碍、逆境、灾祸。",
+      "plain": "遭遇挫折时，区分外部阻碍与内在局限。调整策略比硬扛更有效。",
+      "theme": "逆风受阻"
+    }
+  },
+  {
+    "id": 31,
+    "name": "Ten of Wands",
+    "title": "权杖十",
+    "up": {
+      "en": "A card of many significances, and some of the readings cannot be harmonized. I set aside that which connects it with honor and good faith. The chief meaning is oppression simply, but it is also fortune, gain, any kind of success, and then it is the oppression of these things. It is also a card of false-seeming, disguise, perfidy. The place which the figure is approaching may suffer from the rods that he carries. Success is stultified if the Nine of Swords follows, and if it is a question of a lawsuit, there will be certain loss.",
+      "section": 2,
+      "zh": "一张具有多重意义的牌，有些解读无法调和。我搁置将其与荣誉和诚信联系的说法。主要意义是单纯的压迫，但它也是命运、收益、任何种类的 success，然后就是这些事物的压迫。它也是一张假象、伪装、诡诈之牌。图中人物接近的地方可能遭受他所携带的权杖的伤害。若九宝剑跟随，success 将被贬低；若是诉讼问题，必然有损失。",
+      "plain": "表面胜利可能暗藏代价。审视成功背后的隐性成本与风险。",
+      "theme": "虚功实损"
+    },
+    "rev": {
+      "en": "Contrarieties, difficulties, intrigues, and their analogies.",
+      "section": 2,
+      "zh": "对立、困难、阴谋及其类比。",
+      "plain": "陷入复杂人际博弈时，简化信息源。聚焦关键事实而非猜测动机。",
+      "theme": "迷雾缠结"
+    }
+  },
+  {
+    "id": 32,
+    "name": "Page of Wands",
+    "title": "权杖侍从",
+    "up": {
+      "en": "Dark young man, faithful, a lover, an envoy, a postman. Beside a man, he will bear favorable testimony concerning him. A dangerous rival, if followed by the Page of Cups. Has the chief qualities of his suit. He may signify family intelligence.",
+      "section": 2,
+      "zh": "一个年轻的深色皮肤男子，忠诚，情人，使者，邮差。在一名男子身旁，他会为他作有利的证词。若紧随其后的是圣杯侍从，则是一个危险的对手。他具有本花色（权杖）的主要特质。也可能表示家庭消息。",
+      "plain": "当有人向你传递好消息或承担联络任务时，先确认对方是否可靠且立场一致。",
+      "theme": "可靠传讯"
+    },
+    "rev": {
+      "en": "Anecdotes, announcements, evil news. Also indecision and the instability which accompanies it.",
+      "section": 2,
+      "zh": "闲谈、公告、坏消息。也暗示犹豫不决及其伴随的不稳定状态。",
+      "plain": "面对模糊的信息或反复摇摆的决定，暂停行动以观察局势变化。",
+      "theme": "信息混乱"
+    }
+  },
+  {
+    "id": 33,
+    "name": "Knight of Wands",
+    "title": "权杖骑士",
+    "up": {
+      "en": "Departure, absence, flight, emigration. A dark young man, friendly. Change of residence.",
+      "section": 2,
+      "zh": "出发、缺席、逃亡、移民。一个友好的年轻深色皮肤男子。住所变更。",
+      "plain": "当你感到需要离开当前环境以寻求新机会时，评估搬迁带来的实际影响。",
+      "theme": "变动启程"
+    },
+    "rev": {
+      "en": "Rupture, division, interruption, discord.",
+      "section": 2,
+      "zh": "破裂、分裂、中断、不和。",
+      "plain": "当关系或计划出现裂痕时，尝试沟通而非强行维持现状。",
+      "theme": "关系断裂"
+    }
+  },
+  {
+    "id": 34,
+    "name": "Queen of Wands",
+    "title": "权杖王后",
+    "up": {
+      "en": "A dark woman, country-woman, friendly, chaste, loving, honorable. If the card beside her signifies a man, she is well disposed towards him; if a woman, she is interested in the Querent. Also, love of money, or a certain success in business.",
+      "section": 2,
+      "zh": "一个友好的深色皮肤女子，乡村出身，贞洁，充满爱，有尊严。若她旁边的牌代表一名男子，她对他心怀善意；若代表一名女子，她对问者感兴趣。此外，还象征对金钱的喜爱，或在商业上取得一定成功。",
+      "plain": "遇到一位务实且注重利益的女性时，考虑如何平衡情感与物质需求。",
+      "theme": "务实女性"
+    },
+    "rev": {
+      "en": "Good, economical, obliging, serviceable. Signifies also—but in certain positions and in the neighborhood of other cards tending in such directions—opposition, jealousy, even deceit and infidelity.",
+      "section": 2,
+      "zh": "善良、节俭、乐于助人、有用。在某些位置及邻近指向相同方向的牌时，也象征反对、嫉妒，甚至欺骗和不忠。",
+      "plain": "警惕表面友善背后可能隐藏的嫉妒或背叛，尤其是在涉及利益分配时。",
+      "theme": "潜在敌意"
+    }
+  },
+  {
+    "id": 35,
+    "name": "King of Wands",
+    "title": "权杖国王",
+    "up": {
+      "en": "Dark man, friendly, countryman, generally married, honest and conscientious. The card always signifies honesty, and may mean news concerning an unexpected heritage to fall in before very long.",
+      "section": 2,
+      "zh": "一个友好的深色皮肤男子，乡村出身，通常已婚，诚实且尽职。这张牌始终象征诚实，也可能意味着在不久的将来会有一笔意外遗产的消息。",
+      "plain": "在信任他人处理重要事务前，核实其过往信誉和动机。",
+      "theme": "诚信可靠"
+    },
+    "rev": {
+      "en": "Good, but severe; austere, yet tolerant.",
+      "section": 2,
+      "zh": "善良但严厉；简朴，却宽容。",
+      "plain": "面对严格的管理者或规则时，理解其背后的保护意图并寻找合作空间。",
+      "theme": "严宽相济"
+    }
+  },
+  {
+    "id": 36,
+    "name": "Ace of Cups",
+    "title": "圣杯王牌",
+    "up": {
+      "en": "House of the true heart, joy, content, abode, nourishment, abundance, fertility; Holy Table, felicity hereof.",
+      "section": 2,
+      "zh": "真心的居所，喜悦，满足，居所，滋养，丰盈，生育；圣餐桌，此处的幸福。",
+      "plain": "当内心真正安定时，生活会如圣餐般给予滋养与圆满。",
+      "theme": "心灵归宿"
+    },
+    "rev": {
+      "en": "House of the false heart, mutation, instability, revolution.",
+      "section": 2,
+      "zh": "假心的居所，变异，不稳定，革命。",
+      "plain": "当情感根基不稳时，内心的动荡可能引发外在的剧变。",
+      "theme": "情感动荡"
+    }
+  },
+  {
+    "id": 37,
+    "name": "Two of Cups",
+    "title": "圣杯二",
+    "up": {
+      "en": "Love, passion, friendship, affinity, union, concord, sympathy, the inter-relation of the sexes, and—as a suggestion apart from all offices of divination—that desire which is not in Nature, but by which Nature is sanctified.",
+      "section": 2,
+      "zh": "爱，激情，友谊，亲和，结合，和谐，同情，两性的相互关系，以及——作为独立于所有占卜职能之外的暗示——一种并非源于自然、却使自然得以神圣化的欲望。",
+      "plain": "真正的亲密关系能超越本能，让彼此的情感连接具有升华的意义。",
+      "theme": "灵魂共鸣"
+    },
+    "rev": {
+      "en": "Passion.",
+      "section": 4,
+      "zh": "激情。",
+      "plain": "单凭炽热的激情而缺乏深层连接，往往难以维持长久的关系。",
+      "theme": "纯粹激情"
+    }
+  },
+  {
+    "id": 38,
+    "name": "Three of Cups",
+    "title": "圣杯三",
+    "up": {
+      "en": "The conclusion of any matter in plenty, perfection and merriment; happy issue, victory, fulfilment, solace, healing.",
+      "section": 2,
+      "zh": "任何事务以丰盛、完美和欢乐告终；幸福的结局，胜利，实现，安慰，治愈。",
+      "plain": "努力付出的成果最终会带来完美的团聚与内心的安宁。",
+      "theme": "圆满团聚"
+    },
+    "rev": {
+      "en": "Expedition, dispatch, achievement, end. It signifies also the side of excess in physical enjoyment, and the pleasures of the senses.",
+      "section": 2,
+      "zh": "迅速行动、及时办妥、达成、结束。也指身体享受与感官乐趣过度的一面。",
+      "plain": "事情正加快收尾时，留意自己是否用过多的庆祝、消费或刺激来放松。把真正的满足和短暂的兴奋分开想一想。",
+      "theme": "节制享乐"
+    }
+  },
+  {
+    "id": 39,
+    "name": "Four of Cups",
+    "title": "圣杯四",
+    "up": {
+      "en": "Weariness, disgust, aversion, imaginary vexations, as if the wine of this world had caused satiety only; another wine, as if a fairy gift, is now offered the wastrel, but he sees no consolation therein. This is also a card of blended pleasure.",
+      "section": 2,
+      "zh": "疲惫，厌恶，反感，想象的烦恼，仿佛世俗的酒液只带来了厌倦；另一种酒，仿佛精灵的礼物，现在被提供给浪子，但他看不到其中的安慰。这也是混合愉悦的一张牌。",
+      "plain": "对现状感到倦怠时，新的机遇或许就在眼前，只是需要重新审视才能发现其价值。",
+      "theme": "倦怠与盲点"
+    },
+    "rev": {
+      "en": "Novelty, presage, new instruction, new relations.",
+      "section": 2,
+      "zh": "新奇，预兆，新教导，新关系。",
+      "plain": "打破旧有的疲惫感后，新的启示与人际关系将随之而来。",
+      "theme": "新生契机"
+    }
+  },
+  {
+    "id": 40,
+    "name": "Five of Cups",
+    "title": "圣杯五",
+    "up": {
+      "en": "It is a card of loss, but something remains over; three have been taken, but two are left; it is a card of inheritance, patrimony, transmission, but not corresponding to expectations; with some interpreters it is a card of marriage, but not without bitterness or frustration.",
+      "section": 2,
+      "zh": "这是一张损失之牌，但仍有留存；三件被取走，两件尚余；它是一张继承、家产、传承之牌，但与期望不符；依某些解者，它亦是一张婚姻之牌，却非不伴随苦涩或失望。",
+      "plain": "失去之后仍有余留，期待与所得之间常有落差。",
+      "theme": "失落与传承"
+    },
+    "rev": {
+      "en": "News, alliances, affinity, consanguinity, ancestry, return, false projects.",
+      "section": 2,
+      "zh": "消息、联盟、亲缘、血缘、祖先、归来、虚假计划。",
+      "plain": "旧关系或家族纽带可能重新浮现，需辨别其中真诚与虚妄。",
+      "theme": "旧缘重访"
+    }
+  },
+  {
+    "id": 41,
+    "name": "Six of Cups",
+    "title": "圣杯六",
+    "up": {
+      "en": "A card of the past and of memories, looking back, as—for example—on childhood; happiness, enjoyment, but coming rather from the past; things that have vanished. Another reading reverses this, giving new relations, new knowledge, new environment, and then the children are disporting in an unfamiliar precinct.",
+      "section": 2,
+      "zh": "一张过去与记忆之牌，回顾往昔，例如童年；幸福、享受，但多源于过往；已消逝之事。另一种解读则相反，给予新关系、新知识、新环境，那时孩童在陌生领地嬉戏。",
+      "plain": "回忆既带来温暖也带来距离，新的开始往往伴随着对旧环境的陌生感。",
+      "theme": "回望与新境"
+    },
+    "rev": {
+      "en": "The future, renewal, that which will come to pass presently.",
+      "section": 2,
+      "zh": "未来、更新、即将发生之事。",
+      "plain": "放下对过去的执念，才能看清前方正在展开的新局面。",
+      "theme": "面向新生"
+    }
+  },
+  {
+    "id": 42,
+    "name": "Seven of Cups",
+    "title": "圣杯七",
+    "up": {
+      "en": "Fairy favors, images of reflection, sentiment, imagination, things seen in the glass of contemplation; some attainment in these degrees, but nothing permanent or substantial is suggested.",
+      "section": 2,
+      "zh": "仙女恩赐、倒影之像、情感、想象、在沉思之镜中所见之物；在这些层面有所达成，但不暗示任何持久或实质之物。",
+      "plain": "内心的幻想与情感投射虽能带来片刻满足，却难以转化为稳固的现实成果。",
+      "theme": "虚幻之影"
+    },
+    "rev": {
+      "en": "Desire, will, determination, project.",
+      "section": 2,
+      "zh": "欲望、意志、决心、计划。",
+      "plain": "将飘忽的幻想落地为具体的行动目标，是突破停滞的关键。",
+      "theme": "意志落地"
+    }
+  },
+  {
+    "id": 43,
+    "name": "Eight of Cups",
+    "title": "圣杯八",
+    "up": {
+      "en": "The card speaks for itself on the surface, but other readings are entirely antithetical—giving joy, mildness, timidity, honor, modesty. In practice, it is usually found that the card shows the decline of a matter, or that a matter which has been thought to be important is really of slight consequence—either for good or evil.",
+      "section": 2,
+      "zh": "此牌表面意义自明，但其他解读截然相反——赋予喜悦、温和、怯懦、荣誉、谦逊。实践中，通常发现此牌显示一事之衰败，或一件本被认为重要之事其实微不足道——无论好坏。",
+      "plain": "看似重要的事情可能正走向终结，需重新评估其真实价值与影响。",
+      "theme": "表象与实相"
+    },
+    "rev": {
+      "en": "Great joy, happiness, feasting.",
+      "section": 2,
+      "zh": "极大的喜悦、幸福、宴饮。",
+      "plain": "当表面的平静被打破，内心积压的情感与快乐可能会以爆发式的方式显现。",
+      "theme": "喜悦爆发"
+    }
+  },
+  {
+    "id": 44,
+    "name": "Nine of Cups",
+    "title": "圣杯九",
+    "up": {
+      "en": "Concord, contentment, physical bien-être; also victory, success, advantage; satisfaction for the Querent or person for whom the consultation is made.",
+      "section": 2,
+      "zh": "和谐、满足、身体上的安康；亦指胜利、成功、优势；对问者或咨询所涉之人的满意。",
+      "plain": "当内心安宁且身心俱佳时，往往也伴随着顺遂与成就。",
+      "theme": "身心安泰"
+    },
+    "rev": {
+      "en": "Truth, loyalty, liberty; but the readings vary and include mistakes, imperfections, etc.",
+      "section": 2,
+      "zh": "真理、忠诚、自由；但解读各异，包括错误、不完美等。",
+      "plain": "看似平静之下可能隐藏着不忠或失误，需警惕表象与实质的偏差。",
+      "theme": "虚假安稳"
+    }
+  },
+  {
+    "id": 45,
+    "name": "Ten of Cups",
+    "title": "圣杯十",
+    "up": {
+      "en": "Contentment, repose of the entire heart; the perfection of that state; also perfection of human love and friendship; if with several picture-cards, a person who is taking charge of the Querent's interests; also the town, village or country inhabited by the Querent.",
+      "section": 2,
+      "zh": "满足、全心的安宁，此种状态之圆满；也指人间爱情与友谊的圆满；若与几张人物牌同现，则指照管问者利益的人；也指问者所住的城镇、村庄或国度。",
+      "plain": "家庭圆满与情感成熟带来深层宁静，也可能象征你所在的社群或环境。",
+      "theme": "圆满归属"
+    },
+    "rev": {
+      "en": "Repose of the false heart, indignation, violence.",
+      "section": 2,
+      "zh": "虚假心灵的休憩、愤怒、暴力。",
+      "plain": "表面平静可能掩盖内心的怨怼或冲突，需注意情绪积压带来的破坏力。",
+      "theme": "伪和缓"
+    }
+  },
+  {
+    "id": 46,
+    "name": "Page of Cups",
+    "title": "圣杯侍从",
+    "up": {
+      "en": "Fair young man, one impelled to render service and with whom the Querent will be connected; a studious youth; news, message; application, reflection, meditation; also these things directed to business.",
+      "section": 2,
+      "zh": "俊美的青年，受驱使去提供服务并与问者产生关联；好学的少年；消息、讯息；申请、反思、冥想；以及这些事物应用于事务中。",
+      "plain": "一个真诚且专注的消息或新机会正与你相连，值得用心思考其潜在价值。",
+      "theme": "真诚讯号"
+    },
+    "rev": {
+      "en": "Taste, inclination, attachment, seduction, deception, artifice.",
+      "section": 2,
+      "zh": "品味、倾向、依恋、诱惑、欺骗、诡计。",
+      "plain": "小心那些以好感或依赖为名的诱导，它们可能偏离了真诚的方向。",
+      "theme": "情感陷阱"
+    }
+  },
+  {
+    "id": 47,
+    "name": "Knight of Cups",
+    "title": "圣杯骑士",
+    "up": {
+      "en": "Arrival, approach—sometimes that of a messenger; advances, proposition, demeanor, invitation, incitement.",
+      "section": 2,
+      "zh": "抵达、接近——有时是信使的抵达；进展、提议、举止、邀请、煽动。",
+      "plain": "好消息或新的邀约正在靠近，准备好迎接这一积极的互动。",
+      "theme": "积极邀约"
+    },
+    "rev": {
+      "en": "Trickery, artifice, subtlety, swindling, duplicity, fraud.",
+      "section": 2,
+      "zh": "诡计、阴谋、狡黠、诈骗、双重人格、欺诈。",
+      "plain": "警惕那些带有欺骗性质的接触或提议，避免陷入复杂的算计之中。",
+      "theme": "险恶谋略"
+    }
+  },
+  {
+    "id": 48,
+    "name": "Queen of Cups",
+    "title": "圣杯王后",
+    "up": {
+      "en": "Good, fair woman; honest, devoted woman, who will do service to the Querent; loving intelligence, and hence the gift of vision; success, happiness, pleasure; also wisdom, virtue; a perfect spouse and a good mother.",
+      "section": 2,
+      "zh": "一位善良、容貌秀美的女子；诚实、尽心，会为问者效劳；有爱心的智慧，因而具备洞见之才；成功、幸福、愉悦；也指智慧、美德；理想的配偶与贤良的母亲。",
+      "plain": "当关系中的支持感足够稳定时，可以试着把信任交给对方，并观察其回馈是否真实。",
+      "theme": "忠诚滋养"
+    },
+    "rev": {
+      "en": "The accounts vary; good woman; otherwise, distinguished woman but one not to be trusted; perverse woman; vice, dishonor, depravity.",
+      "section": 2,
+      "zh": "记载不一：善良女性；否则是杰出女性但不可信赖；邪恶女性；恶行、耻辱、堕落。",
+      "plain": "若他人表面优秀却言行不一，需警惕其动机，避免在关键事务中过度依赖。",
+      "theme": "表象疏离"
+    }
+  },
+  {
+    "id": 49,
+    "name": "King of Cups",
+    "title": "圣杯国王",
+    "up": {
+      "en": "Fair man, man of business, law, or divinity; responsible, disposed to oblige the Querent; also equity, art and science, including those who profess science, law and art; creative intelligence.",
+      "section": 2,
+      "zh": "俊朗男子，从事商业、法律或神职者；有责任感，愿意为问事者帮忙；亦即公平、艺术与科学，包括那些宣称精通科学、法律和艺术的人；创造性智力。",
+      "plain": "面对专业领域中的合作机会，先确认对方的资质与诚意，再决定投入程度。",
+      "theme": "专业权衡"
+    },
+    "rev": {
+      "en": "Dishonest, double-dealing man; roguery, exaction, injustice, vice, scandal, pillage, considerable loss.",
+      "section": 2,
+      "zh": "不诚的、狡诈的双面人；狡猾、勒索、不公、恶行、丑闻、掠夺、巨大损失。",
+      "plain": "遇到看似有利但条款模糊的交易时，应暂停推进，重新核实潜在风险。",
+      "theme": "利益陷阱"
+    }
+  },
+  {
+    "id": 50,
+    "name": "Ace of Swords",
+    "title": "宝剑王牌",
+    "up": {
+      "en": "Triumph, the excessive degree in everything, conquest, triumph of force. It is a card of great force, in love as well as in hatred. The crown may carry a much higher significance than comes usually within the sphere of fortune-telling.",
+      "section": 2,
+      "zh": "胜利，一切事物中的极端状态，征服，强力的胜利。这是一张极具力量的牌，在爱与恨中皆如此。王冠可能具有比通常命运占卜范畴内更高的意义。",
+      "plain": "当情绪达到峰值时，先区分这是真实的成就还是失控的冲动，再决定是否行动。",
+      "theme": "极值边界"
+    },
+    "rev": {
+      "en": "The same, but the results are disastrous; another account says—conception—childbirth, augmentation, multiplicity.",
+      "section": 2,
+      "zh": "同上，但结果灾难性；另一说法称——受孕——分娩、增加、多重性。",
+      "plain": "若计划因过度扩张而面临崩溃，需立即评估核心目标，舍弃次要分支以保整体。",
+      "theme": "失控反噬"
+    }
+  },
+  {
+    "id": 51,
+    "name": "Two of Swords",
+    "title": "宝剑二",
+    "up": {
+      "en": "Conformity and the equipoise which it suggests, courage, friendship, concord in a state of arms; another reading gives tenderness, affection, intimacy. The suggestion of harmony and other favorable readings must be considered in a qualified manner, as Swords generally are not symbolical of beneficent forces in human affairs.",
+      "section": 2,
+      "zh": "一致性与它所暗示的平衡，勇气、友谊、武装状态下的和谐；另一种解读给予温柔、情感、亲密。关于和谐及其他有利解读的建议必须以限定方式考虑，因为宝剑通常不代表人类事务中的有益力量。",
+      "plain": "在冲突中寻找共识时，注意区分表面的和平与深层的敌意，避免过早放松警惕。",
+      "theme": "谨慎和解"
+    },
+    "rev": {
+      "en": "Imposture, falsehood, duplicity, disloyalty.",
+      "section": 2,
+      "zh": "伪装、虚假、狡诈、背信。",
+      "plain": "当沟通中出现反复无常的信号时，优先验证事实而非猜测意图，防止被误导。",
+      "theme": "信任断裂"
+    }
+  },
+  {
+    "id": 52,
+    "name": "Three of Swords",
+    "title": "宝剑三",
+    "up": {
+      "en": "Removal, absence, delay, division, rupture, dispersion, and all that the design signifies naturally, being too simple and obvious to call for specific enumeration.",
+      "section": 2,
+      "zh": "移除、缺席、延迟、分裂、断裂、离散，以及该图样自然所意指的一切；因其过于简单明了，无需具体列举。",
+      "plain": "当事情被搁置或中断时，先确认目标是否仍清晰。",
+      "theme": "暂停与分离"
+    },
+    "rev": {
+      "en": "Mental alienation, error, loss, distraction, disorder, confusion.",
+      "section": 2,
+      "zh": "精神疏离、错误、损失、分心、混乱、无序、困惑。",
+      "plain": "思绪纷乱时，试着写下当前最困扰你的一个念头。",
+      "theme": "心智纷乱"
+    }
+  },
+  {
+    "id": 53,
+    "name": "Four of Swords",
+    "title": "宝剑四",
+    "up": {
+      "en": "Vigilance, retreat, solitude, hermit's repose, exile, tomb and coffin. It is these last that have suggested the design.",
+      "section": 2,
+      "zh": "警觉、退避、独处、隐士的安歇、流放、坟墓和棺材。正是后两者启发了这一图样的设计。",
+      "plain": "在需要深度反思或暂时退出喧嚣时，给自己一段安静的时间。",
+      "theme": "孤独与警觉"
+    },
+    "rev": {
+      "en": "Wise administration, circumspection, economy, avarice, precaution, testament.",
+      "section": 2,
+      "zh": "善于管理、审慎、节俭、贪财、防备、遗嘱。",
+      "plain": "面对资源分配或未来规划时，需平衡长远准备与当下需求。",
+      "theme": "审慎管理"
+    }
+  },
+  {
+    "id": 54,
+    "name": "Five of Swords",
+    "title": "宝剑五",
+    "up": {
+      "en": "Degradation, destruction, revocation, infamy, dishonor, loss, with the variants and analogues of these.",
+      "section": 2,
+      "zh": "堕落、毁灭、撤销、耻辱、不义名声、损失，以及这些概念的变体和类似物。",
+      "plain": "当遭遇重大挫折或声誉受损时，思考如何重建内在价值。",
+      "theme": "坠落与名誉"
+    },
+    "rev": {
+      "en": "The same; burial and obsequies.",
+      "section": 2,
+      "zh": "同上；埋葬与葬礼。",
+      "plain": "在经历终结或哀悼时，允许自己完成必要的告别仪式。",
+      "theme": "终结与哀悼"
+    }
+  },
+  {
+    "id": 55,
+    "name": "Six of Swords",
+    "title": "宝剑六",
+    "up": {
+      "en": "Journey by water, route, way, envoy, commissionary, expedient.",
+      "section": 2,
+      "zh": "水路旅行、路线、道路、使者、特使、权宜之计。",
+      "plain": "在寻求新路径或传递重要信息时，注意沟通渠道的选择。",
+      "theme": "水路与使者"
+    },
+    "rev": {
+      "en": "Declaration, confession, publicity; one account says that it is a proposal of love.",
+      "section": 2,
+      "zh": "宣告、坦白、公开化；有一种说法认为它是爱情的提议。",
+      "plain": "在决定何时公开秘密或表达情感时，评估其潜在影响。",
+      "theme": "公开与告白"
+    }
+  },
+  {
+    "id": 56,
+    "name": "Seven of Swords",
+    "title": "宝剑七",
+    "up": {
+      "en": "Design, attempt, wish, hope, confidence; also quarrelling, a plan that may fail, annoyance. The design is uncertain in its import, because the significations are widely at variance with each other.",
+      "section": 2,
+      "zh": "设计、尝试、愿望、希望、信心；也指争吵、可能失败的计划、烦恼。此设计的重要性不确定，因为其含义彼此差异甚大。",
+      "plain": "当你的计划充满变数且引发争执时，先确认目标是否值得投入。",
+      "theme": "意图与分歧"
+    },
+    "rev": {
+      "en": "Good advice, counsel, instruction, slander, babbling.",
+      "section": 2,
+      "zh": "良言、建议、教诲、诽谤、闲谈。",
+      "plain": "面对外界的声音，分辨哪些是有益的建议，哪些是无益的纷扰。",
+      "theme": "辨别真伪"
+    }
+  },
+  {
+    "id": 57,
+    "name": "Eight of Swords",
+    "title": "宝剑八",
+    "up": {
+      "en": "Bad news, violent chagrin, crisis, censure, power in trammels, conflict, calumny; also sickness.",
+      "section": 2,
+      "zh": "坏消息、激烈的苦痛、危机、谴责、受束缚的力量、冲突、诬蔑；也指疾病。",
+      "plain": "在遭遇打击或困境时，审视被束缚的内在力量如何影响局面。",
+      "theme": "困局与痛楚"
+    },
+    "rev": {
+      "en": "Disquiet, difficulty, opposition, accident, treachery; what is unforeseen; fatality.",
+      "section": 2,
+      "zh": "不安、困难、反对、意外、背叛；未预见之事；命运。",
+      "plain": "当意外或背叛打破预期时，思考如何在不确定的环境中保持定力。",
+      "theme": "意外之变"
+    }
+  },
+  {
+    "id": 58,
+    "name": "Nine of Swords",
+    "title": "宝剑九",
+    "up": {
+      "en": "Death, failure, miscarriage, delay, deception, disappointment, despair.",
+      "section": 2,
+      "zh": "死亡、失败、流产、延迟、欺骗、失望、绝望。",
+      "plain": "在经历挫折或失去时，允许自己感受失落，并准备重新出发。",
+      "theme": "终结与失望"
+    },
+    "rev": {
+      "en": "Imprisonment, suspicion, doubt, reasonable fear, shame.",
+      "section": 2,
+      "zh": "监禁、怀疑、疑虑、合理的恐惧、羞耻。",
+      "plain": "面对内心的怀疑或外界的质疑时，区分合理的谨慎与过度的自我否定。",
+      "theme": "疑虑与羞耻"
+    }
+  },
+  {
+    "id": 59,
+    "name": "Ten of Swords",
+    "title": "宝剑十",
+    "up": {
+      "en": "Whatsoever is intimated by the design; also pain, affliction, tears, sadness, desolation. It is not especially a card of violent death.",
+      "section": 2,
+      "zh": "设计所暗示的一切；也指痛苦、磨难、泪水、悲伤、荒凉。它并非特别代表暴力死亡的牌。",
+      "plain": "在经历深刻的悲伤或损失时，关注内心被压抑的情感如何寻求出口。",
+      "theme": "哀伤与释放"
+    },
+    "rev": {
+      "en": "Advantage, profit, success, favor, but none of these are permanent; also power and authority.",
+      "section": 2,
+      "zh": "优势、利益、成功、恩惠，但这些均非永久；也指权力与权威。",
+      "plain": "在获得暂时性的成功或权力时，思考其背后的代价与不可持续性。",
+      "theme": "短暂的优势"
+    }
+  },
+  {
+    "id": 60,
+    "name": "Page of Swords",
+    "title": "宝剑侍从",
+    "up": {
+      "en": "Authority, overseeing, secret service, vigilance, spying, examination, and the qualities thereto belonging.",
+      "section": 2,
+      "zh": "权威、监督、秘密服务、警戒、窥探、审查，以及与之相关的品质。",
+      "plain": "当需要掌握全局时，先建立清晰的观察与核查机制。",
+      "theme": "审慎监督"
+    },
+    "rev": {
+      "en": "More evil side of these qualities; what is unforeseen, unprepared state; sickness is also intimated.",
+      "section": 2,
+      "zh": "这些品质的更邪恶一面；未预见到的、未准备的状态；也暗示疾病。",
+      "plain": "在缺乏准备或信息不全时，警惕潜在的隐患与失控。",
+      "theme": "防备疏漏"
+    }
+  },
+  {
+    "id": 61,
+    "name": "Knight of Swords",
+    "title": "宝剑骑士",
+    "up": {
+      "en": "Skill, bravery, capacity, defense, address, enmity, wrath, war, destruction, opposition, resistance, ruin. There is therefore a sense in which the card signifies death, but it carries this meaning only in its proximity to other cards of fatality.",
+      "section": 2,
+      "zh": "技巧、勇敢、能力、防御、应对、敌意、愤怒、战争、毁灭、对抗、抵抗、败坏。因此这张牌有象征死亡的含义，但仅在邻近其他凶险牌时承载此义。",
+      "plain": "面对冲突时，评估自身实力与对方意图，避免无谓的正面硬碰。",
+      "theme": "刚强对峙"
+    },
+    "rev": {
+      "en": "Imprudence, incapacity, extravagance.",
+      "section": 2,
+      "zh": "鲁莽、无能、奢侈浪费。",
+      "plain": "在资源有限时，克制冲动与过度消耗，以保留应对空间。",
+      "theme": "节制行动"
+    }
+  },
+  {
+    "id": 62,
+    "name": "Queen of Swords",
+    "title": "宝剑王后",
+    "up": {
+      "en": "Widowhood, female sadness and embarrassment, absence, sterility, mourning, privation, separation.",
+      "section": 2,
+      "zh": "丧偶、女子的悲伤与窘境、离去、不育、哀悼、匮乏、分离。",
+      "plain": "在经历失去或隔离时，允许自己感受情绪并寻求必要的支持。",
+      "theme": "孤独哀思"
+    },
+    "rev": {
+      "en": "Malice, bigotry, artifice, prudery, bale, deceit.",
+      "section": 2,
+      "zh": "恶意、偏执、诡计、拘谨、厄运、欺骗。",
+      "plain": "在人际互动中保持真诚，避免因猜忌或伪装而损害信任。",
+      "theme": "真诚相待"
+    }
+  },
+  {
+    "id": 63,
+    "name": "King of Swords",
+    "title": "宝剑国王",
+    "up": {
+      "en": "Whatsoever arises out of the idea of judgment and all its connexions—power, command, authority, militant intelligence, law, offices of the crown, and so forth.",
+      "section": 2,
+      "zh": "凡由审判观念及其一切关联所生者——权力、命令、权威、军事智慧、法律、王室职务等。",
+      "plain": "在决策过程中，明确规则与责任边界，确保公正与秩序。",
+      "theme": "公正裁决"
+    },
+    "rev": {
+      "en": "Cruelty, perversity, barbarity, perfidy, evil intention.",
+      "section": 2,
+      "zh": "残忍、歪曲、野蛮、背信、恶念。",
+      "plain": "在行使权力或制定规则时，注意人性底线，避免滥用与伤害。",
+      "theme": "仁厚为政"
+    }
+  },
+  {
+    "id": 64,
+    "name": "Ace of Pentacles",
+    "title": "星币王牌",
+    "up": {
+      "en": "Perfect contentment, felicity, ecstasy; also speedy intelligence; gold.",
+      "section": 2,
+      "zh": "完美的满足、幸福、狂喜；亦指迅捷的讯息；黄金。",
+      "plain": "当内心充满圆满与喜悦时，也留意那些迅速到来的消息或机遇。",
+      "theme": "圆满之福"
+    },
+    "rev": {
+      "en": "The evil side of wealth, bad intelligence; also great riches. In any case it shows prosperity, comfortable material conditions, but whether these are of advantage to the possessor will depend on whether the card is reversed or not.",
+      "section": 2,
+      "zh": "财富的邪恶面，不良的讯息；亦指巨大的财富。无论如何都显示繁荣与舒适的物质条件，但这些是否对持有者有利，取决于牌是正位还是逆位。",
+      "plain": "审视物质丰盈背后的阴影，判断其真正惠及与否需看整体语境。",
+      "theme": "物丰之辨"
+    }
+  },
+  {
+    "id": 65,
+    "name": "Two of Pentacles",
+    "title": "星币二",
+    "up": {
+      "en": "On the one hand it is represented as a card of gaiety, recreation and its connections, which is the subject of the design; but it is read also as news and messages in writing, as obstacles, agitation, trouble, embroilment.",
+      "section": 2,
+      "zh": "一方面，它表现欢快、消遣及相关事物，这正是图画的题旨；另一方面，也可解作书面消息与讯息、阻碍、骚动、麻烦与纠纷。",
+      "plain": "在庆祝与娱乐中保持清醒，警惕潜在的阻碍与纷扰。",
+      "theme": "乐中留神"
+    },
+    "rev": {
+      "en": "Enforced gaiety, simulated enjoyment, literal sense, handwriting, composition, letters of exchange.",
+      "section": 2,
+      "zh": "被迫的欢乐，伪装的享受，字面意义、手写、文章写作、汇票。",
+      "plain": "分辨真实的愉悦与强行的表演，关注文字与契约的细节。",
+      "theme": "真伪之分"
+    }
+  },
+  {
+    "id": 66,
+    "name": "Three of Pentacles",
+    "title": "星币三",
+    "up": {
+      "en": "Métier, trade, skilled labor; usually, however, regarded as a card of nobility, aristocracy, renown, glory.",
+      "section": 2,
+      "zh": "专业、手艺、熟练劳动；但通常也视为象征高贵、贵族、声望和荣耀的牌。",
+      "plain": "尊重专业技艺与身份地位，追求卓越的声誉。",
+      "theme": "名望之业"
+    },
+    "rev": {
+      "en": "Mediocrity, in work and otherwise, puerility, pettiness, weakness.",
+      "section": 2,
+      "zh": "平庸，在工作中及其他方面，幼稚、琐碎、软弱。",
+      "plain": "克服工作中的平庸与幼稚，避免陷入琐碎无力之中。",
+      "theme": "去俗求精"
+    }
+  },
+  {
+    "id": 67,
+    "name": "Four of Pentacles",
+    "title": "星币四",
+    "up": {
+      "en": "The surety of possessions, cleaving to that which one has, gift, legacy, inheritance.",
+      "section": 2,
+      "zh": "财产的确定性，坚守已得之物，礼物、遗产、继承。",
+      "plain": "珍惜并稳固已有的资产与传承，不轻易动摇根基。",
+      "theme": "守成之安"
+    },
+    "rev": {
+      "en": "Suspense, delay, opposition.",
+      "section": 2,
+      "zh": "悬而未决，延迟，反对。",
+      "plain": "面对停滞与阻力时，保持耐心并寻求突破。",
+      "theme": "破局之时"
+    }
+  },
+  {
+    "id": 68,
+    "name": "Five of Pentacles",
+    "title": "星币五",
+    "up": {
+      "en": "The card foretells material trouble above all, whether in the form illustrated—that is, destitution—or otherwise. For some cartomancists, it is a card of love and lovers—wife, husband, friend, mistress; also concordance, affinities. These alternatives cannot be harmonized.",
+      "section": 2,
+      "zh": "此牌首要预示物质上的困扰，无论以图示的形式——即赤贫——还是以其他方式。对某些纸牌术士而言，它是爱与恋人的牌——妻子、丈夫、朋友、情妇；也代表和谐与亲和。这些说法无法调和。",
+      "plain": "当现实压力与情感牵绊同时压来，先分辨哪部分是必须面对的生存问题。",
+      "theme": "物质与情感的冲突"
+    },
+    "rev": {
+      "en": "Disorder, chaos, ruin, discord, profligacy.",
+      "section": 2,
+      "zh": "混乱、无序、毁灭、不和、放荡。",
+      "plain": "在失控的消耗中暂停，审视哪些行为正在侵蚀你的根基。",
+      "theme": "秩序崩塌"
+    }
+  },
+  {
+    "id": 69,
+    "name": "Six of Pentacles",
+    "title": "星币六",
+    "up": {
+      "en": "Presents, gifts, gratification; another account says attention, vigilance; now is the accepted time, present prosperity, etc.",
+      "section": 2,
+      "zh": "礼物、馈赠、满足；另一说法称其为注意、警觉；现在是被接受的时刻，当下的繁荣等。",
+      "plain": "在获得或给予时保持清醒，确认此刻的顺遂是否值得继续投入。",
+      "theme": "当下馈赠"
+    },
+    "rev": {
+      "en": "Desire, cupidity, envy, jealousy, illusion.",
+      "section": 2,
+      "zh": "欲望、贪婪、嫉妒、忌恨、幻象。",
+      "plain": "当贪念遮蔽了真实需求，问自己究竟想要什么。",
+      "theme": "贪欲蒙蔽"
+    }
+  },
+  {
+    "id": 70,
+    "name": "Seven of Pentacles",
+    "title": "星币七",
+    "up": {
+      "en": "These are exceedingly contradictory; in the main, it is a card of money, business, barter; but one reading gives altercation, quarrel—and another innocence, ingenuity, purgation.",
+      "section": 2,
+      "zh": "这些含义极其矛盾；主要而言，它是金钱、生意、交易的牌；但一种解读给出争执、争吵——另一种则给出无辜、机敏、净化。",
+      "plain": "在利益交换中警惕冲突，同时保留真诚与灵活的空间。",
+      "theme": "交易中的矛盾"
+    },
+    "rev": {
+      "en": "Cause for anxiety regarding money which it may be proposed to lend.",
+      "section": 2,
+      "zh": "关于拟借出的金钱令人担忧。",
+      "plain": "在出借资金前，评估对方信用与自身承受力。",
+      "theme": "借贷风险"
+    }
+  },
+  {
+    "id": 71,
+    "name": "Eight of Pentacles",
+    "title": "星币八",
+    "up": {
+      "en": "Work, employment, commission, craftsmanship, skill in craft and business, perhaps in the preparatory stage.",
+      "section": 2,
+      "zh": "工作、雇佣、委托、手艺、工艺与生意中的技艺，或许处于准备阶段。",
+      "plain": "在筹备新事务时，专注打磨细节与流程。",
+      "theme": "技艺筹备"
+    },
+    "rev": {
+      "en": "Voided ambition, vanity, cupidity, exaction, usury. It may also signify the possession of skill, in the sense of the ingenious mind turned to cunning and intrigue.",
+      "section": 2,
+      "zh": "空泛的野心、虚荣、贪婪、苛刻索取、高利贷。也可表示拥有技艺，意指机巧之心转向诡计与阴谋。",
+      "plain": "当能力被用于算计而非创造，重新审视行动背后的动机。",
+      "theme": "技艺异化"
+    }
+  },
+  {
+    "id": 72,
+    "name": "Nine of Pentacles",
+    "title": "星币九",
+    "up": {
+      "en": "Prudence, safety, success, accomplishment, certitude, discernment.",
+      "section": 2,
+      "zh": "审慎、安全、成功、成就、确信、明辨。",
+      "plain": "当局面稳定时，保持清醒的判断与稳妥的行动。",
+      "theme": "稳健明辨"
+    },
+    "rev": {
+      "en": "Roguery, deception, voided project, bad faith.",
+      "section": 2,
+      "zh": "狡诈、欺骗、落空的项目、坏心。",
+      "plain": "警惕那些以善意包装的算计，核实承诺的真实意图。",
+      "theme": "防范欺诈"
+    }
+  },
+  {
+    "id": 73,
+    "name": "Ten of Pentacles",
+    "title": "星币十",
+    "up": {
+      "en": "Gain, riches; family matters, archives, extraction, the abode of a family.",
+      "section": 2,
+      "zh": "收益、财富；家庭事务、档案、开采、家庭的居所。",
+      "plain": "关注家庭根基与资源积累，审视现有的资产状况。",
+      "theme": "家业丰盈"
+    },
+    "rev": {
+      "en": "Chance, fatality, loss, robbery, games of hazard; sometimes gift, dowry, pension.",
+      "section": 2,
+      "zh": "偶然、命运、损失、抢劫、冒险游戏；有时指礼物、嫁妆、养老金。",
+      "plain": "面对意外得失或风险投资，需重新评估财务的安全边界。",
+      "theme": "风险波动"
+    }
+  },
+  {
+    "id": 74,
+    "name": "Page of Pentacles",
+    "title": "星币侍从",
+    "up": {
+      "en": "Application, study, scholarship, reflection; another reading says news, messages and the bringer thereof; also rule, management.",
+      "section": 2,
+      "zh": "专注、学习、学术、反思；另一种解读为消息、信使及其带来者；也指统治、管理。",
+      "plain": "在求知与管理中保持专注，留意重要信息的传递。",
+      "theme": "专注治事"
+    },
+    "rev": {
+      "en": "Prodigality, dissipation, liberality, luxury, unfavorable news.",
+      "section": 2,
+      "zh": "挥霍、放纵、慷慨、奢侈、不利消息。",
+      "plain": "节制不必要的开销，避免被过度慷慨误导。",
+      "theme": "节制开支"
+    }
+  },
+  {
+    "id": 75,
+    "name": "Knight of Pentacles",
+    "title": "星币骑士",
+    "up": {
+      "en": "Utility, serviceableness, interest, responsibility, rectitude—all on the normal and external plane.",
+      "section": 2,
+      "zh": "实用、能派上用场、利益、责任、正直；这些都体现在日常与外在层面。",
+      "plain": "在外部事务中承担具体责任，追求实际的服务价值。",
+      "theme": "务实尽责"
+    },
+    "rev": {
+      "en": "Inertia, idleness, repose of that kind, stagnation; also placidity, discouragement, carelessness.",
+      "section": 2,
+      "zh": "惰性、怠工、此类休息、停滞；也指平静、沮丧、粗心大意。",
+      "plain": "克服内心的懈怠，避免因疏忽而错失行动时机。",
+      "theme": "克服惰性"
+    }
+  },
+  {
+    "id": 76,
+    "name": "Queen of Pentacles",
+    "title": "星币王后",
+    "up": {
+      "en": "Opulence, generosity, magnificence, security, liberty.",
+      "section": 2,
+      "zh": "丰裕、慷慨、壮丽、安全、自由。",
+      "plain": "当资源与安全感充盈时，以慷慨的姿态稳固根基。",
+      "theme": "富足安稳"
+    },
+    "rev": {
+      "en": "Evil, suspicion, suspense, fear, mistrust.",
+      "section": 2,
+      "zh": "恶、疑虑、悬而未决、恐惧、不信任。",
+      "plain": "在疑虑与不安中，先暂停判断并核实事实。",
+      "theme": "疑惧不安"
+    }
+  },
+  {
+    "id": 77,
+    "name": "King of Pentacles",
+    "title": "星币国王",
+    "up": {
+      "en": "Valour, realizing intelligence, business and normal intellectual aptitude, sometimes mathematical gifts and attainments of this kind; success in these paths.",
+      "section": 2,
+      "zh": "勇气、能把想法落实的才智、经商和一般的智力禀赋，有时也指数学天赋和这类造诣；在这些方面获得成功。",
+      "plain": "凭借才智与胆识经营事业，追求专业领域的成就。",
+      "theme": "智勇双全"
+    },
+    "rev": {
+      "en": "Vice, weakness, ugliness, perversity, corruption, peril.",
+      "section": 2,
+      "zh": "恶习、软弱、丑陋、乖戾、腐化、危险。",
+      "plain": "警惕自身弱点与偏执，避免陷入高风险的抉择。",
+      "theme": "险弱"
+    }
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "slot": 2,
+    "version": "清光绪十年刻本《观音灵》",
+    "source": "清光绪十年刻本《觀音靈》",
+    "count": 100,
+    "includesHead": false
+  },
+  {
+    "slot": 3,
+    "version": "啬色园黄大仙百签 · 公版参考资料集 v1.0.0",
+    "source": "啬色园黄大仙百签 · 公版参考资料集 v1.0.0",
+    "count": 100,
+    "includesHead": false
+  },
+  {
+    "slot": 4,
+    "version": "北海观音明善堂《八仙吕仙祖灵签》",
+    "source": "北海观音明善堂《八仙呂仙祖靈籤》",
+    "count": 60,
+    "includesHead": false
+  },
+  {
+    "slot": 5,
+    "version": "《月老一百签》通行古文摘句本",
+    "source": "知籤意《月老一百籤》录文",
+    "count": 100
+  },
+  {
+    "slot": 6,
+    "version": "屏东慈凤宫《阿猴妈祖灵签》",
+    "source": "屏东慈凤宫《阿猴媽祖靈籤》",
+    "count": 100,
+    "includesHead": false
+  },
+  {
+    "slot": 7,
+    "version": "文昌求签 · 雷雨师百签流传本",
+    "source": "《文昌廟靈簽》网络录文",
+    "count": 100
+  },
+  {
+    "slot": 8,
+    "version": "武财神求签 · 通用六十甲子签",
+    "source": "武財神通用签制，诗文据本站六十甲子传本",
+    "count": 60
+  },
+  {
+    "slot": 9,
+    "version": "北海观音明善堂《济公活佛灵签》",
+    "source": "北海觀音明善堂濟公籤",
+    "count": 60
+  },
+  {
+    "slot": 10,
+    "version": "《玄天上帝灵签》五十一签流传本",
+    "source": "台灣好廟網《玄天上帝靈籤》录文",
+    "count": 51
+  },
+  {
+    "slot": 11,
+    "version": "《车公九十六灵签》流传本",
+    "source": "時者解籤《車公九十六靈籤》录文",
+    "count": 96
+  },
+  {
+    "slot": 12,
+    "version": "太清境《天公签》甲子六十签及四支附签",
+    "source": "太清境《天公籤》录文",
+    "count": 64
+  },
+  {
+    "slot": 13,
+    "version": "嘉义城隍庙《城隍灵签》",
+    "source": "嘉义城隍庙《城隍靈籤》",
+    "count": 33,
+    "includesHead": true
+  },
+  {
+    "slot": 14,
+    "version": "《福德灵签》三十二签流传本",
+    "source": "流年知否《福德靈籤》录文",
+    "count": 32
+  },
+  {
+    "slot": 15,
+    "version": "《秘本诸葛神数》384签流传文本",
+    "source": "《秘本諸葛神數》诗文旧录",
+    "count": 384
+  },
+  {
+    "slot": 16,
+    "version": "台湾六十甲子签传本 · qiantong 0.1.5",
+    "source": "台湾六十甲子签传本 · qiantong 0.1.5",
+    "count": 60,
+    "includesHead": false
+  }
+]
